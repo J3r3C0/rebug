@@ -1,0 +1,6 @@
+[
+  {"timestamp": "2026-01-30T10:00:00Z", "type": "USER_LOGIN", "payload": {"user": "alice"}},
+  {"timestamp": "2026-01-30T10:00:01Z", "type": "DB_QUERY", "payload": {"sql": "SELECT 1"}},
+  {"timestamp": "2026-01-30T10:00:02Z", "type": "CACHE_SET", "payload": {"key": "session"}},
+  {"timestamp": "2026-01-30T10:00:03Z", "type": "USER_LOGIN", "payload": {"user": "bob"}}
+]

@@ -1,0 +1,2 @@
+[console_scripts]
+rebug = rebug.cli:main
